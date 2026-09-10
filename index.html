@@ -1,92 +1,98 @@
 <!DOCTYPE html>
+<!-- ============================================================
+     TEMPLATE — Página pessoal com CSS Grid
+     Programação Web / Introdução às Tecnologias Web — IFAL
 
-<html>
+     COMO USAR:
+     1) Copie ESTE index.html para o seu repositório (não mude a estrutura).
+     2) Escolha UM dos 3 temas de CSS (tema-1-indigo.css, tema-2-escuro.css
+        ou tema-3-editorial.css) e salve-o no seu projeto como  estilo.css
+        (é o nome que este HTML carrega logo abaixo).
+     3) Troque os textos marcados com "TROQUE" pelo seu conteúdo.
+
+     IMPORTANTE: o LAYOUT é feito com CSS Grid e é o mesmo nos 3 temas.
+     Você escolhe a APARÊNCIA (fonte, cores, bordas), não o layout.
+     ============================================================ -->
+<html lang="pt-BR">
+
 <head>
-  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <link rel="stylesheet" href="style (1).css"/>
-  <title>Hello, World!</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Pessoal — Seu Nome</title>
+  <!-- Salve o tema escolhido como "estilo (1).css" (mesma pasta deste arquivo) -->
+  <link rel="stylesheet" href="estilo.css">
 </head>
+
 <body>
-  <div class="cabecalho">
-    <section>
-      <h1>Manoel Wellington da Silva de Lima</h1>
-      <h2>Estudante de Desenvolvimento de Sistemas</h2>
-      <h3><p>Sou aluno do Instituto Federal de Alagoas(IFAL) Campus Maceió</p></h3>
-      <h3><p>Atualmente no 1°Ano/2026  Turma: 911C</p></h3>
-    </section>
-    <section><img class="minha_foto" src="Manoel22.jpg"</imh></section>
+  <div class="pagina">
+
+    <!-- ====== CABEÇALHO — TROQUE pelo seu nome e sua frase ====== -->
+    <header class="cabecalho">
+      <h1>Manoel Wellington</h1>
+      <p>Estudante de Sistemas de Informação · IFAL</p>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <!-- ====== CONTEÚDO PRINCIPAL ====== -->
+    <main class="principal">
+      <section id="sobre" class="cartao">
+        <h2>Sobre mim</h2>
+        <!-- TROQUE por uma breve apresentação sua -->
+        <p>Olá! Meu nome é Manoel, tenho 16 anos e sou estudante de Sistemas de Informação. Sou fortemente ligado à cultura e gosto de explorar diferentes formas de expressão e criatividade. Também sou apaixonado por tecnologia, programação e desenvolvimento de sites, além de gostar bastante de jogos. Estou sempre buscando aprender coisas novas, desenvolver minhas habilidades e transformar minhas ideias em projetos.</p>
+      </section>
+
+      <section id="projetos" class="cartao">
+        <h2>Projetos</h2>
+        <!-- Galeria com Grid: cada .projeto é um card; adicione/remova à vontade -->
+        <div class="projetos">
+          <article class="projeto">
+            <h3>Projeto 1</h3>
+            <p>O que é e o que você fez. TROQUE por um projeto seu.</p>
+          </article>
+          <article class="projeto">
+            <h3>Projeto 2</h3>
+            <p>Descrição curta do projeto.</p>
+          </article>
+          <article class="projeto">
+            <h3>Projeto 3</h3>
+            <p>Descrição curta do projeto.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====== BARRA LATERAL ====== -->
+    <aside class="lateral">
+      <section class="cartao">
+        <h2>Habilidades</h2>
+        <!-- TROQUE pelas suas habilidades -->
+        <ul class="habilidades">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Grid</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+
+      <section id="contato" class="cartao">
+        <h2>Contato</h2>
+        <!-- TROQUE pelos seus links -->
+        <ul class="contato">
+          <li>✉️ <a href="mailto:voce@exemplo.com">mwsl3@aluno.ifal.edu.br</a></li>
+          <li>🐙 <a href="https://github.com/SEU-USUARIO">https://github.com/NEKO220810</a></li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- ====== RODAPÉ — TROQUE o nome ====== -->
+    <footer class="rodape">© 2026 Manoel Wellington · feito com HTML + CSS Grid</footer>
+
   </div>
-  <main>
-    <div class="assunto">
-      <section>
-        
-        <h3>Data de nascimento: 22/08/2010</h3>
-        <h4>Meu endereço: </h4>
-        <p>Joaquim Gomes- AL Conjunto: Maria José Santana de Oliveira</p>
-        <p> Naturalidade:  AL - Maceió</p>
-        <h4>Interesses Pessoais:</h4>
-        <div><p> Sou apaixonado por dança e amo a cultura mexicana</p></div>
-        <div><p>gosto de aprender coisas novas e sou muito decisivo</p></div>
-        <div><p>Meu sonho é seguir a área de psicólogia e pericia criminal</p></div>
-        <div><p>Estou aqui para aprender a ser um programador bem sucedido, pois é uma das áreas que eu quero atuar futuramente.</p></div>
-      </section>
-      <section>
-        <h2>Cursos</h2>
-        <h3>Desenvolvimento de Sistemas - IFAL MACEIO</h3>
-        <h2>estou em fase de aprendizado de:</h2>
-        <div>• HTML
-          
-          <div>• CSS </div> 
-        <div>•JAVASCRIPT</div>
-          <div>•PROG.WEB</div>
-        <aside><a href="https://www2.ifal.edu.br/campus/maceio/ensino/cursos/tecnicos-integrados/desenvolvimento-de-sistemas">Saiba mais</a></aside>
-      </section>
-    </div>
-  </main>
-  <h2>Meus contatos</h2>
- <section> 
-   <foote>
-   
-  
-    <a href="https://www.instagram.com/manoel_.limaa?igsh=MWRoeDYyb2ZxbnJjMg=="><img class="foto_insta" src="Instagram.jpg"</a>
-      <a href="https://github.com/NEKO220810"><img class="foto_git" src="Git.jpg"</a>
-        <a href="https://www.tiktok.com/@manoel.lim4?_r=1&_t=ZS-95P32g6ZcYs"><img class=foto_tiktok src="Tiktok.jpg"</a>
-                                                                               
-       </foote>
-        </section>
-<section>                              
-         <div> <h4>Minhas Atividdes</h4> </div>
-          
-            <h4>Atividade em dupla       </h4>
-          <ul>    <li><a href="index2.html"> formulário.</a></li>   
-          </ul>
-</section>          
-          <h3>Capitulo 4</h3>
-    <ul>
-      <li><a href="cap04-at1.html"> Capitulo04 atv1.</a></li>
-      <li><a href="cap04-at2.html"> Capitulo04 atv2.</a></li>
-      <li><a href="cap04-at3.html"> Capitulo04 atv3.</a></li>
-      <li><a href="cap04-at4.html"> Capitulo04 atv4.</a></li>
-    </ul>
-          
-<section>
-  <h3> Capitulo 5 - Formulários HTML</h3>
-  <nav> 
-    <ul>
-      <li><a href="cap05-at1.html"> Capitulo05 atv1.</a></li>
-      <li><a href="cap05-at2.html"> Capitulo05 atv2.</a></li>
-      <li><a href="cap05-at3.html"> Capitulo05 atv3.</a></li>
-      <li><a href="cap05-at4.html"> Capitulo05 atv4.</a></li>
-      <li><a href="cap05-at5.html"> Capitulo05 atv5.</a></li>
-    </ul>
-    
-  </nav>
-</section>
-<section>
-<h3>Atividade de Fatoração </h3>
-  <ul><li><a href="Cap7.html"> Atividade de refatoração</a></li></ul>
-  
-</section>
-          
 </body>
+
 </html>
+
